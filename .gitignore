@@ -1,0 +1,11 @@
+# felixkoch71 local ignores (4c991a)
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+dist/
+build/
+*.egg-info/
+.venv/
+.mypy_cache/
+*.log
